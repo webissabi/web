@@ -12,15 +12,11 @@
 !index.html
 !style.css
 !images/
-!images/*
 !skins/
 !skins/*
 !skins/*/*
 
-!sujain.html
-!images/sujain/
-!images/sujain/*
-!sujain.css
+!landing.css
 !cityociel9.html
 !cityociel9.css
 !test-cityociel9.mjs

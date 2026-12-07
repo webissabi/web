@@ -9,8 +9,16 @@ assert.ok(images.reduce((size, path) => size + statSync(path).size, 0) < 5_000_0
 for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) {
   assert.ok(html.includes(`id="${id}"`), `Missing anchor: ${id}`);
 }
-assert.doesNotMatch(html, /수자인|리버파크|용현동 604/);
+assert.doesNotMatch(html, /수자인|리버파크|용현동 604|clairepark96|riverpark-demo|sujain\.css/i);
 assert.match(html, /href="tel:1661-3027"/);
+assert.match(html, /og:url" content="https:\/\/webissabi\.github\.io\/web\/cityociel9\.html"/);
+assert.match(readFileSync('index.html', 'utf8'), /content="0; url=cityociel9\.html"/);
+for (const [, path] of html.matchAll(/<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"/g)) {
+  if (path.startsWith('https://')) continue;
+  for (const skin of ['classic', 'modern', 'luxury']) {
+    assert.ok(statSync(path.replace('${skin}', skin)).isFile());
+  }
+}
 
 for (const [navigator, separator] of [
   [{ userAgent: 'iPhone', platform: 'iPhone', maxTouchPoints: 5 }, '&'],

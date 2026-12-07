@@ -1,4 +1,4 @@
-/* 수자인 페이지의 정보 순서와 강조를 조절한다. 테마 색상은 기존 토큰을 사용한다. */
+/* 분양 페이지의 정보 순서와 강조를 조절한다. 테마 색상은 기존 토큰을 사용한다. */
 body { --font: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; --title-font: "Gowun Batang", "AppleMyungjo", serif; font-size: 18px; }
 .site-head h1, .offer h2, .sec__title { font-family: var(--title-font); }
 .site-head { padding: 36px var(--pad) 30px; background: var(--brand); color: var(--brand-fg); }
