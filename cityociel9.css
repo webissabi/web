@@ -1,0 +1,56 @@
+/* 기존 포토명함 레이아웃에 현장별 정보 배치만 추가한다. */
+body {
+  --brand: #3d2f43;
+  --brand-fg: #ffffff;
+  --accent: #d6c9bb;
+  --accent-fg: #2e2233;
+  --fg: #2e2233;
+  --muted: #6e6570;
+  --line: #e7e0dc;
+  --surface-2: #f6f3f0;
+  --notice-bg: #3d2f43;
+  --notice-fg: #ffffff;
+  --notice-title: #d6c9bb;
+}
+.sec__title, .offer h2 { color: var(--brand); }
+.site-head { padding-top: 42px; }
+.site-head h1 { font-size: clamp(30px, 7.8vw, 46px); }
+.site-head__facts span { font-size: 14px; }
+.section-nav { display: flex; background: var(--surface); border-bottom: 1px solid var(--line); }
+.section-nav a { flex: 1; padding: 16px 4px; text-align: center; font-size: 14px; font-weight: 600; }
+.offer { margin-top: 20px; box-shadow: none; border: 1px solid var(--line); border-radius: var(--radius); }
+.offer h2 { font-size: clamp(27px, 7vw, 34px); }
+.offer h2 strong { white-space: nowrap; }
+.offer .eyebrow { color: var(--fg); }
+.conditions { margin: 0; }
+.conditions > div { display: grid; grid-template-columns: 70px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+.conditions dt { font-size: 15px; color: var(--muted); }
+.conditions dd { margin: 0; font-size: 16px; font-weight: 700; }
+.conditions dd span { font-weight: 400; }
+.spec > div { font-size: 16px; }
+.feature-list span { color: var(--fg); }
+.section-note { margin: 14px var(--pad) 0; font-size: 14px; color: var(--muted); }
+.section-note + .sec__body { margin-top: 24px; }
+.floorplans h3 { margin: 26px 0 12px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 18px; }
+.floorplans h3:first-child { margin-top: 0; }
+.image-link { display: block; }
+.image-link img { border: 1px solid var(--line); }
+.bar { max-width: var(--maxw); margin: 0 auto; }
+.bar__btn { font-size: 16px; }
+.bar__btn + .bar__btn { border-left: 1px solid var(--line); }
+.skip-link { position: fixed; top: -100px; left: 12px; z-index: 30; padding: 12px; background: var(--surface); }
+.skip-link:focus { top: 12px; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+.bar a:focus-visible { outline-color: var(--brand-fg); outline-offset: -5px; }
+.field input:focus, .field select:focus { outline-color: var(--brand); }
+.agree input { accent-color: var(--brand); }
+.field select {
+  appearance: none;
+  padding-right: 44px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10'%3E%3Cpath d='m2 2 6 6 6-6' fill='none' stroke='%233d2f43' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 16px 10px;
+}
+@media (forced-colors: active) { .field select { appearance: auto; background-image: none; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }

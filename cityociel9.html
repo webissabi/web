@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- viewport-fit=cover 가 없으면 env(safe-area-inset-*) 이 항상 0으로 계산된다.
+     이게 빠지면 iOS 에서 하단 고정 바가 홈 인디케이터에 가려진다 -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>시티오씨엘 9단지 오션파크뷰 | 방문예약 상담</title>
+<meta name="description" content="시티오씨엘 9단지 오션파크뷰 분양 안내 · 방문예약 상담 신청">
+
+<!-- 유입이 100% 카톡·문자 링크라 OG 미리보기가 곧 첫인상이다.
+     og:image 는 절대주소만 허용되므로 배포 주소가 확정되면 og:image 를 실제 배포 주소의 절대주소로 교체하고 og:url 을 추가한다.
+     카카오는 SVG 를 렌더하지 않으므로 반드시 PNG/JPG 를 건다 -->
+<meta property="og:url" content="https://clairepark96.github.io/riverpark-demo/cityociel9.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="시티오씨엘 9단지 오션파크뷰">
+<meta property="og:description" content="총 1,949세대 · 최고 49층 · 계약금 1,000만원으로 입주까지">
+<meta property="og:image" content="https://clairepark96.github.io/riverpark-demo/images/cityociel9/promotion.jpeg">
+
+<!-- 시안은 ?skin= 으로 고른다. HTML 을 3벌로 복사하면 버그 하나를 3번 고쳐야 한다.
+     <link> 를 style.css 보다 먼저 넣어야 색이 한 번 번쩍였다가 바뀌지 않는다.
+     허용 목록으로만 받는다 — URL 값을 그대로 경로에 넣으면 임의 파일을 끼워넣을 수 있다 -->
+<script>
+  const SKINS = ['classic', 'modern', 'luxury'];
+  const param = new URLSearchParams(location.search).get('skin');
+  const skin = SKINS.includes(param) ? param : 'classic';
+  document.head.insertAdjacentHTML('beforeend',
+    `<link rel="stylesheet" href="skins/${skin}/tokens.css">`);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sujain.css?v=2">
+<link rel="stylesheet" href="cityociel9.css">
+</head>
+<body>
+<a class="skip-link" href="#overview">본문 바로가기</a>
+<div class="wrap">
+<header class="site-head">
+  <p class="eyebrow">CITY O CIEL · OCEAN PARK VIEW</p>
+  <h1>시티오씨엘 9단지<br><strong>오션파크뷰</strong></h1>
+  <p class="site-head__lead">공원과 바다를 품은 새로운 일상</p>
+  <div class="site-head__facts"><span>총 1,949세대</span><span>최고 49층</span><span>2030년 4월 입주예정</span></div>
+</header>
+<nav class="section-nav" aria-label="페이지 메뉴"><a href="#overview">사업개요</a><a href="#location">입지환경</a><a href="#types">평형안내</a><a href="#apply">방문예약</a></nav>
+<section class="offer" aria-labelledby="offer-title">
+  <p class="eyebrow">분양조건 안내</p>
+  <h2 id="offer-title">계약금 <strong>1,000만원</strong>으로<br>입주까지</h2>
+  <p class="offer__status">선착순 동·호 지정 계약 안내</p>
+  <dl class="conditions">
+    <div><dt>중도금</dt><dd>60% <span>이자후불제</span></dd></div>
+    <div><dt>거주의무</dt><dd>없음</dd></div>
+    <div><dt>전매제한</dt><dd>최초 당첨자 발표일부터 1년</dd></div>
+  </dl>
+  <p class="offer__note">세부 적용 조건과 잔금 납부 등 계약 내용은 상담 및 계약서로 확인해 주세요.</p>
+  <a class="offer__link" href="tel:1661-3027"><span>분양 문의</span><strong>1661-3027</strong></a>
+</section>
+<section class="sec" id="overview" aria-labelledby="overview-title">
+  <span class="section-divider" aria-hidden="true"></span><h2 class="sec__title" id="overview-title">1,949세대의 대단지</h2>
+  <p class="section-lead">용현·학익 도시개발사업지에 들어서는<br>시티오씨엘 내 최대 규모 주거단지</p>
+  <div class="sec__body"><a class="image-link" href="images/cityociel9/main_1.webp" target="_blank" rel="noopener" aria-label="시티오씨엘 9단지 조감도와 사업개요 크게 보기 (새 탭)"><img src="images/cityociel9/main_1.webp" alt="시티오씨엘 9단지 조감도와 사업개요" width="1080" height="736" loading="lazy"></a></div>
+  <dl class="spec">
+    <div><dt>위치</dt><dd>인천 미추홀구 학익동 587-427 일원</dd></div>
+    <div><dt>규모</dt><dd>지하 2층 ~ 지상 49층 · 총 9개동<br><strong>1,949세대</strong></dd></div>
+    <div><dt>주차대수</dt><dd>2,660대</dd></div>
+    <div><dt>입주예정</dt><dd>2030년 4월</dd></div>
+    <div><dt>시공사</dt><dd>현대산업개발 · 현대건설 · 포스코이앤씨</dd></div>
+    <div><dt>분양보증</dt><dd>HUG</dd></div>
+  </dl>
+</section>
+<section class="sec" id="location" aria-labelledby="location-title">
+  <span class="section-divider" aria-hidden="true"></span><h2 class="sec__title" id="location-title">교통부터 생활까지</h2>
+  <p class="section-lead">주거·상업·문화시설 확충이 기대되는 미래 주거타운</p>
+  <ul class="feature-list">
+    <li><span>교통</span><p>수인분당선 <strong>학익역 예정</strong><br>KTX 송도역 예정 · GTX-B 청학역 예정<br>능해IC 및 제2경인고속도로 접근성</p></li>
+    <li><span>생활</span><p>시티오씨엘 약 <strong>1만 3천여 세대</strong> 주거타운 계획<br>인천뮤지엄파크 예정<br>인하대병원 등 의료시설 접근성</p></li>
+    <li><span>교육</span><p>용현학익초 예정 · 용현학익중 예정</p></li>
+  </ul>
+  <div class="sec__body"><a class="image-link" href="images/cityociel9/loc_1.webp" target="_blank" rel="noopener" aria-label="광역 교통망과 시티오씨엘 위치 안내도 크게 보기 (새 탭)"><img src="images/cityociel9/loc_1.webp" alt="광역 교통망과 시티오씨엘 위치 안내도" width="1080" height="835" loading="lazy"></a></div>
+  <p class="section-note">교통·학교·문화시설 등 예정 사업은 관계기관의 계획에 따라 변경되거나 지연될 수 있습니다.</p>
+</section>
+<section class="sec" aria-labelledby="park-title">
+  <span class="section-divider" aria-hidden="true"></span><h2 class="sec__title" id="park-title">공원과 바다, 더블 조망</h2>
+  <p class="section-lead">그랜드파크 예정 · 일부 세대 파크뷰 및 오션뷰</p>
+  <div class="sec__body"><a class="image-link" href="images/cityociel9/pre_1.webp" target="_blank" rel="noopener" aria-label="그랜드파크 예정 부지와 시티오씨엘 주거타운 계획 크게 보기 (새 탭)"><img src="images/cityociel9/pre_1.webp" alt="그랜드파크 예정 부지와 시티오씨엘 주거타운 계획" width="1080" height="750" loading="lazy"></a></div>
+  <p class="section-note">동·층·향·세대 위치에 따라 조망이 달라질 수 있습니다.</p>
+  <div class="sec__body"><a class="image-link" href="images/cityociel9/main_2.webp" target="_blank" rel="noopener" aria-label="시티오씨엘 9단지 동별 배치와 조경 계획 크게 보기 (새 탭)"><img src="images/cityociel9/main_2.webp" alt="시티오씨엘 9단지 동별 배치와 조경 계획" width="1080" height="755" loading="lazy"></a></div>
+</section>
+<section class="sec" id="types" aria-labelledby="types-title">
+  <span class="section-divider" aria-hidden="true"></span><h2 class="sec__title" id="types-title">라이프스타일에 맞는 평형</h2>
+  <p class="section-lead">59㎡부터 펜트하우스 136㎡까지<br>이미지를 누르면 크게 볼 수 있습니다.</p>
+  <div class="sec__body floorplans"><h3>59㎡ · 75㎡</h3><a class="image-link" href="images/cityociel9/type_1.webp" target="_blank" rel="noopener" aria-label="59㎡와 75㎡ 평면 안내 크게 보기 (새 탭)"><img src="images/cityociel9/type_1.webp" alt="59㎡와 75㎡ 평면 안내" width="1080" height="748" loading="lazy"></a><h3>84㎡</h3><a class="image-link" href="images/cityociel9/type_2.webp" target="_blank" rel="noopener" aria-label="84A·84B 타입 평면 안내 크게 보기 (새 탭)"><img src="images/cityociel9/type_2.webp" alt="84A·84B 타입 평면 안내" width="1080" height="748" loading="lazy"></a><h3>95㎡ · 101㎡ A타입</h3><a class="image-link" href="images/cityociel9/type_3.webp" target="_blank" rel="noopener" aria-label="95㎡와 101A 타입 평면 안내 크게 보기 (새 탭)"><img src="images/cityociel9/type_3.webp" alt="95㎡와 101A 타입 평면 안내" width="1080" height="748" loading="lazy"></a><h3>101㎡ B타입 · 110㎡</h3><a class="image-link" href="images/cityociel9/type_4.webp" target="_blank" rel="noopener" aria-label="101B 타입과 110㎡ 평면 안내 크게 보기 (새 탭)"><img src="images/cityociel9/type_4.webp" alt="101B 타입과 110㎡ 평면 안내" width="1080" height="748" loading="lazy"></a><h3>133㎡ · 136㎡ 펜트하우스</h3><a class="image-link" href="images/cityociel9/type_5.webp" target="_blank" rel="noopener" aria-label="133㎡와 136㎡ 펜트하우스 평면 안내 크게 보기 (새 탭)"><img src="images/cityociel9/type_5.webp" alt="133㎡와 136㎡ 펜트하우스 평면 안내" width="1080" height="748" loading="lazy"></a></div>
+  <p class="section-note">평면 및 면적 표기는 제공된 안내자료 기준이며, 세부 사항은 계약 시 확인해 주세요.</p>
+</section>
+<section class="sec" aria-labelledby="promotion-title">
+  <span class="section-divider" aria-hidden="true"></span><h2 class="sec__title" id="promotion-title">분양 안내</h2>
+  <div class="sec__body"><img src="images/cityociel9/promotion.jpeg" alt="시티오씨엘 9단지 오션파크뷰 분양 안내. 계약금 1,000만원으로 입주까지, 1,949세대, 일부 세대 공원과 바다 조망. 문의 1661-3027." width="1080" height="1534" loading="lazy"></div>
+</section>
+<section class="sec sec--visit" aria-labelledby="visit-title">
+  <span class="section-divider" aria-hidden="true"></span><h2 class="sec__title" id="visit-title">방문예약 및 상담</h2>
+  <p class="section-lead">방문 전 예약해 주시면 장소와 상담 일정을 안내해 드립니다.</p>
+  <dl class="spec"><div><dt>대표번호</dt><dd><a href="tel:1661-3027">1661-3027</a></dd></div><div><dt>담당자</dt><dd>성윤희 팀장</dd></div><div><dt>직통번호</dt><dd><a href="tel:010-8482-9050">010-8482-9050</a></dd></div></dl>
+</section>
+  <section class="sec" id="apply">
+    <h2 class="sec__title">방문예약 신청</h2>
+
+    <form class="form" id="leadForm" novalidate>
+      <label class="field">
+        <span class="field__label">이름</span>
+        <input name="name" type="text" required maxlength="20" autocomplete="name" placeholder="성함을 입력해 주세요">
+      </label>
+
+      <label class="field">
+        <span class="field__label">연락처</span>
+        <!-- 3분할 입력은 모바일에서 포커스 이동이 튀어서 이탈이 난다. 단일 필드 + 자동 하이픈 -->
+        <input name="phone" type="tel" inputmode="numeric" required
+               maxlength="13" autocomplete="tel" placeholder="010-0000-0000">
+      </label>
+
+      <label class="field">
+        <span class="field__label">방문일자</span>
+        <!-- 네이티브 date 피커. 직접 만들면 iOS/Android 양쪽에서 다 깨진다 -->
+        <input name="date" type="date" required>
+      </label>
+
+      <label class="field">
+        <span class="field__label">방문시간</span>
+        <select name="time" required>
+          <option value="">시간을 선택해 주세요</option>
+          <option>10시 이전</option>
+          <option>10:00 ~ 11:00</option>
+          <option>11:00 ~ 12:00</option>
+          <option>13:00 ~ 14:00</option>
+          <option>14:00 ~ 15:00</option>
+          <option>15:00 ~ 16:00</option>
+          <option>16:00 이후</option>
+        </select>
+      </label>
+
+      <label class="agree">
+        <input name="agree" type="checkbox" required>
+        <span>개인정보 수집·이용에 동의합니다 <b>(필수)</b></span>
+      </label>
+      <details class="terms">
+        <summary>수집 항목 및 이용 목적 보기</summary>
+        <p>
+          수집 항목: 이름, 연락처, 방문 희망 일시<br>
+          이용 목적: 방문예약 확인 및 분양 상담 안내<br>
+          보유 기간: 상담 종료 후 즉시 파기<br>
+          동의를 거부하실 수 있으나 이 경우 방문예약 신청이 제한됩니다.
+        </p>
+      </details>
+
+      <p class="form__err" id="formErr" role="alert" hidden></p>
+      <button class="btn btn--primary" type="submit">방문예약 신청하기</button>
+      <p class="form__help">
+        신청 버튼을 누르면 문자앱이 열리며 내용이 자동 입력됩니다.<br>
+        전송 버튼을 눌러야 접수가 완료됩니다.
+      </p>
+    </form>
+  </section>
+
+</main>
+<footer class="foot"><p>시티오씨엘 9단지 오션파크뷰 · 분양 상담 안내</p><p class="foot__sub">본 페이지는 제공된 분양 안내자료를 바탕으로 작성되었습니다. 조감도·배치도는 이해를 돕기 위한 이미지로 실제와 차이가 있을 수 있으며, 사업계획 및 분양조건은 변경될 수 있습니다.</p></footer>
+</div>
+<nav class="bar" aria-label="상담 및 예약"><a class="bar__btn" href="tel:1661-3027">전화상담</a><a class="bar__btn" id="quickSms" href="sms:01084829050">문자문의</a><a class="bar__btn bar__btn--primary" href="#apply">방문예약</a></nav>
+<script>
+// 고객 문의와 예약 문자가 같은 담당자에게 연결되도록 관리한다
+const SITE = {
+  alias: '시티오씨엘9',       // 문자 본문용 축약명. 길면 LMS 로 넘어가 단가가 3배가 된다
+  tel: '1661-3027',        // 고객 → 상담사 대표번호
+  leadPhone: '01084829050' // 신청 문자 수신번호 (상담사)
+};
+
+const form = document.getElementById('leadForm');
+const errBox = document.getElementById('formErr');
+const fields = form.elements;
+const phone = fields.namedItem('phone');
+
+// 지금은 010 만 존재한다(2G 종료로 011/016/019 는 전부 이관됨).
+// 유선번호는 문자 수신이 안 되므로 애초에 받지 않는다.
+const PHONE_RE = /^010-\d{4}-\d{4}$/;
+
+// 자동 하이픈. 입력 중 커서가 끝에 있는 것이 대부분이라 커서 복원은 생략
+phone.addEventListener('input', () => {
+  const d = phone.value.replace(/\D/g, '').slice(0, 11);
+  phone.value = d.length < 4 ? d
+    : d.length < 8 ? `${d.slice(0, 3)}-${d.slice(3)}`
+    : `${d.slice(0, 3)}-${d.slice(3, 7)}-${d.slice(7)}`;
+});
+
+// 과거 날짜 선택 차단. toISOString 은 UTC 기준이라 새벽에 하루 밀린다 → 로컬 기준 포맷 사용
+fields.namedItem('date').min = new Date().toLocaleDateString('sv-SE');
+
+// iOS 는 sms:번호&body=, Android 는 sms:번호?body= 로 구분자가 다르다.
+// 잘못 쓰면 본문이 통째로 무시되고 빈 문자앱만 열린다
+const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const smsLink = (text) =>
+  `sms:${SITE.leadPhone}${isIOS ? '&' : '?'}body=${encodeURIComponent(text)}`;
+
+document.getElementById('quickSms').href =
+  smsLink(`[${SITE.alias}] 분양 문의드립니다.`);
+
+// 브라우저 기본 검증 UI 는 iOS 에서 말풍선이 화면 밖에 뜨는 경우가 있어 직접 표시한다
+const rules = [
+  [() => fields.namedItem('name').value.trim(), '이름을 입력해 주세요.'],
+  [() => PHONE_RE.test(fields.namedItem('phone').value), '연락처를 010-0000-0000 형식으로 입력해 주세요.'],
+  [() => fields.namedItem('date').value && fields.namedItem('date').value >= fields.namedItem('date').min, '방문일자를 선택해 주세요.'],
+  [() => fields.namedItem('time').value, '방문시간을 선택해 주세요.'],
+  [() => fields.namedItem('agree').checked, '개인정보 수집·이용에 동의해 주세요.'],
+];
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+
+  const failed = rules.find(([ok]) => !ok());
+  if (failed) {
+    errBox.textContent = failed[1];
+    errBox.hidden = false;
+    return;
+  }
+  errBox.hidden = true;
+
+  const body = [
+    `[${SITE.alias} 방문예약]`,
+    `성함: ${fields.namedItem('name').value.trim()}`,
+    `연락처: ${fields.namedItem('phone').value}`,
+    `방문: ${fields.namedItem('date').value} ${fields.namedItem('time').value}`,
+  ].join('\n');
+
+  // 개인정보가 서버를 거치지 않고 고객 폰 → 상담사 폰으로 직접 간다 (leadMode: 'sms')
+  location.href = smsLink(body);
+});
+</script>
+
+</body>
+</html>
